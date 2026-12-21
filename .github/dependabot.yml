@@ -1,0 +1,207 @@
+# Managed security automation: no auto-merge.
+version: 2
+updates:
+- package-ecosystem: docker
+  directory: /PyVote
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker
+  directory: /psql
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker
+  directory: /result
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker
+  directory: /result/dotnet
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker
+  directory: /result/tests
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker
+  directory: /worker
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker-compose
+  directory: /
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: docker-compose
+  directory: /result
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: github-actions
+  directory: /
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: npm
+  directory: /result
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: nuget
+  directory: /result/dotnet/Result
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
+- package-ecosystem: nuget
+  directory: /worker
+  schedule:
+    interval: weekly
+    day: monday
+    time: 06:00
+    timezone: Europe/Vienna
+  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  commit-message:
+    prefix: chore(deps)
